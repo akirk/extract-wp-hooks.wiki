@@ -25,7 +25,7 @@ add_filter(
 
 ## Returns
 
-`string` Return the modified text.
+`string` The modified text.
 
 ## Files
 
