@@ -14,6 +14,10 @@ add_filter( 'example_filter2', function ( $text ) {
 - *`string`* `$text` The text to modify.
 - *`string`* `$mode` Extra information that might be useful.
 
+## Returns
+
+`string` Return the modified text.
+
 ## Files
 
 - [/example.php:28](https://github.com/akirk/extract-hooks/blob/main//example.php#L28)
