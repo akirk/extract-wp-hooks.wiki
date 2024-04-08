@@ -23,13 +23,9 @@ add_filter(
 - *`string`* `$text` The text to modify.
 - *`string`* `$mode` Extra information that might be useful.
 
-## Returns
-
-`Extract_Hooks\Return` the modified text.
-
 ## Files
 
-- [/example.php:10](https://github.com/akirk/extract-hooks/blob/main//example.php#L10)
+- [/example.php:12](https://github.com/akirk/extract-hooks/blob/main//example.php#L12)
 ```php
 apply_filters( 'example_filter1', $text, $mode )
 ```

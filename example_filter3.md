@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [/example.php:28](https://github.com/akirk/extract-hooks/blob/main//example.php#L28)
+- [/example.php:30](https://github.com/akirk/extract-hooks/blob/main//example.php#L30)
 ```php
 apply_filters( 'example_filter3', $text, $mode )
 ```
