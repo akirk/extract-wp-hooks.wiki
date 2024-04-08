@@ -16,7 +16,7 @@ add_filter( 'example_filter2', function ( $text ) {
 
 ## Returns
 
-`string` Return the modified text.
+`string` The modified text.
 
 ## Files
 
