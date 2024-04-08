@@ -1,7 +1,7 @@
 
 This is example filter 2.
 
-### Example
+## Example
 
 ```php
 add_filter( 'example_filter2', function ( $text ) {

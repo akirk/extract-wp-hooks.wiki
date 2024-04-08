@@ -1,4 +1,4 @@
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(

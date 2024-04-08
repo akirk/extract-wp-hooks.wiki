@@ -1,7 +1,7 @@
 
 This is example filter 1.
 
-### Auto-generated Example
+## Auto-generated Example
 
 ```php
 add_filter(
