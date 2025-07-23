@@ -20,7 +20,7 @@ add_filter( 'example_filter2', function ( $text ) {
 
 ## Files
 
-- [/example.php:28](https://github.com/akirk/extract-hooks/blob/main//example.php#L28)
+- [/example.php:28](https://github.com/akirk/extract-wp-hooks/blob/main//example.php#L28)
 ```php
 apply_filters( 'example_filter2', $text, $mode )
 ```
