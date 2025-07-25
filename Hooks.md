@@ -15,6 +15,10 @@
 
 - [`user_data_filter`](user_data_filter) Test hook with example code
 
+## gatherpress.php
+
+- [`gatherpress_pseudopostmetas`](gatherpress_pseudopostmetas) Filters the list of data-names and their respective export- and import-callbacks.
+
 ## multiple_params.php
 
 - [`multi_param_hook`](multi_param_hook)
