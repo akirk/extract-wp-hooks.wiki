@@ -27,4 +27,4 @@ apply_filters( 'example_filter2', $text, $mode )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)

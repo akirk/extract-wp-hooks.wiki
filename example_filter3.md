@@ -7,7 +7,7 @@ add_filter(
         $text,
         $mode
     ) {
-        // Your code here
+        // Your code here.
         return $text;
     },
     10,
@@ -29,4 +29,4 @@ apply_filters( 'example_filter3', $text, $mode )
 
 
 
-[Hooks](Hooks)
+[← All Hooks](Hooks)
