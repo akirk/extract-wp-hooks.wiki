@@ -13,7 +13,7 @@ https://github.com/carstingaxion/gatherpress-export-import/blob/main/import-even
 ## Example
 
 Example use of the filter to illustrate function signatures for the callbacks.
-```
+```php
 \add_filter(
     'gatherpress_pseudopostmetas',
     function ( array $pseudopostmetas ): array {
