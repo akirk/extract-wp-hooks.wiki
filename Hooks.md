@@ -15,12 +15,6 @@
 
 - [`user_data_filter`](user_data_filter) Test hook with example code
 
-## example.php
-
-- [`example_filter1`](example_filter1) This is example filter 1.
-- [`example_filter2`](example_filter2) This is example filter 2.
-- [`example_filter3`](example_filter3)
-
 ## multiple_params.php
 
 - [`multi_param_hook`](multi_param_hook)
