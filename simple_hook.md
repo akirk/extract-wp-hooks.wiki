@@ -16,9 +16,9 @@ add_filter(
 
 ## Files
 
-- [tests/fixtures/simple_filter.php:8](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/simple_filter.php#L8)
+- [tests/fixtures/simple_filter.php:7](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/simple_filter.php#L7)
 ```php
-apply_filters('simple_hook', $value)
+apply_filters( 'simple_hook', $value )
 ```
 
 

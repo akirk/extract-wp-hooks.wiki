@@ -24,13 +24,13 @@ add_filter(
 
 ## Files
 
-- [tests/fixtures/complex_params.php:11](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/complex_params.php#L11)
+- [tests/fixtures/complex_params.php:10](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/complex_params.php#L10)
 ```php
 apply_filters(
 		'complex_hook',
-		get_option('setting'),
+		get_option( 'setting' ),
 		$user->ID,
-		array('key' => 'value')
+		array( 'key' => 'value' )
 	)
 ```
 

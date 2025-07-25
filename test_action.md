@@ -15,9 +15,9 @@ add_action(
 
 ## Files
 
-- [tests/fixtures/action_hook.php:8](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/action_hook.php#L8)
+- [tests/fixtures/action_hook.php:7](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/action_hook.php#L7)
 ```php
-do_action('test_action', $data)
+do_action( 'test_action', $data )
 ```
 
 

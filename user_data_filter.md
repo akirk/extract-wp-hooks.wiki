@@ -25,7 +25,7 @@ add_filter('user_data_filter', function($data, $user_id) {
 
 - [tests/fixtures/docblock_with_example.php:19](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/docblock_with_example.php#L19)
 ```php
-apply_filters('user_data_filter', $data, $user_id)
+apply_filters( 'user_data_filter', $data, $user_id )
 ```
 
 

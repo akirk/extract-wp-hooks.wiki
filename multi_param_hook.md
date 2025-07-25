@@ -24,9 +24,9 @@ add_filter(
 
 ## Files
 
-- [tests/fixtures/multiple_params.php:9](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/multiple_params.php#L9)
+- [tests/fixtures/multiple_params.php:8](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/multiple_params.php#L8)
 ```php
-apply_filters('multi_param_hook', $param1, $param2, $extra_data)
+apply_filters( 'multi_param_hook', $param1, $param2, $extra_data )
 ```
 
 
