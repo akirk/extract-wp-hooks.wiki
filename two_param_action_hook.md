@@ -9,12 +9,12 @@ add_action(
     function(
         $param1,
         $param2,
-        $other_param3
+        $other_param3 = null
     ) {
         // Your code here.
     },
     10,
-    3
+    2
 );
 ```
 
