@@ -1,5 +1,5 @@
 
-Complex parameter test with docblock
+Filter the complex hook with proper parameter documentation.
 
 ## Auto-generated Example
 
@@ -27,14 +27,14 @@ add_filter(
 
 ## Files
 
-- [tests/fixtures/complex_params.php:10](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/complex_params.php#L10)
+- [tests/fixtures/complex_params.php:11](https://github.com/akirk/extract-wp-hooks/blob/main/tests/fixtures/complex_params.php#L11)
 ```php
 apply_filters(
-		'complex_hook',
-		get_option( 'setting' ),
-		$user->ID,
-		array( 'key' => 'value' )
-	)
+	'complex_hook',
+	$setting,
+	$user->ID,
+	array( 'key' => 'value' )
+)
 ```
 
 

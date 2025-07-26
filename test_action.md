@@ -1,6 +1,3 @@
-
-Test file with action hook
-
 ## Auto-generated Example
 
 ```php

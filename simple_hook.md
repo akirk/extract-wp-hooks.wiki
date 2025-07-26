@@ -1,6 +1,3 @@
-
-Test file with simple filter
-
 ## Auto-generated Example
 
 ```php

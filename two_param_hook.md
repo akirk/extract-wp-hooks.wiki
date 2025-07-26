@@ -1,6 +1,3 @@
-
-Test file with two parameters
-
 ## Auto-generated Example
 
 ```php

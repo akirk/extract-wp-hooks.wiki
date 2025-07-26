@@ -1,11 +1,15 @@
 
 ## action_hook.php
 
-- [`test_action`](test_action) Test file with action hook
+- [`test_action`](test_action)
 
 ## complex_params.php
 
-- [`complex_hook`](complex_hook) Complex parameter test with docblock
+- [`complex_hook`](complex_hook) Filter the complex hook with proper parameter documentation.
+
+## complex_params_invalid_comment_position.php
+
+- [`complex_hook_invalid_comment`](complex_hook_invalid_comment)
 
 ## docblock_example_word_only.php
 
@@ -21,24 +25,24 @@
 
 ## multiple_params.php
 
-- [`multi_param_hook`](multi_param_hook) Test file with multiple parameters
+- [`multi_param_hook`](multi_param_hook)
 
 ## one_param_action.php
 
-- [`one_param_hook`](one_param_hook) Test file with one parameter using do_action
+- [`one_param_hook`](one_param_hook)
 
 ## simple_filter.php
 
-- [`simple_hook`](simple_hook) Test file with simple filter
+- [`simple_hook`](simple_hook)
 
 ## three_params_action.php
 
-- [`three_param_hook`](three_param_hook) Test file with three parameters using do_action
+- [`three_param_hook`](three_param_hook)
 
 ## two_params_action.php
 
-- [`two_param_hook`](two_param_hook) Test file with two parameters
+- [`two_param_hook`](two_param_hook)
 
 ## zero_params.php
 
-- [`zero_param_hook`](zero_param_hook) Test file with zero parameters using do_action
+- [`zero_param_hook`](zero_param_hook)

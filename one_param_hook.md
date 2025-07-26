@@ -1,6 +1,3 @@
-
-Test file with one parameter using do_action
-
 ## Auto-generated Example
 
 ```php
