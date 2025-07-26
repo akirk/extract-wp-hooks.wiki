@@ -1,9 +1,12 @@
+
+Test file with action hook
+
 ## Auto-generated Example
 
 ```php
 add_action(
-    'test_action',
-    function ( $data ) {
+   'test_action',
+    function( $data ) {
         // Your code here.
     }
 );

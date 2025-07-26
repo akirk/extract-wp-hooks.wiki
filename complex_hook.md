@@ -1,15 +1,18 @@
+
+Complex parameter test with docblock
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'complex_hook',
-    function (
-        $option,
-        $ID,
-        array $string_list
+   'complex_hook',
+    function(
+        string $setting,
+        int $user_id,
+        array $options
     ) {
         // Your code here.
-        return $option;
+        return $setting;
     },
     10,
     3
@@ -18,9 +21,9 @@ add_filter(
 
 ## Parameters
 
-- `$option`
-- `$ID`
-- *`array`* `$string_list`
+- *`string`* `$setting` The setting value
+- *`int`* `$user_id` The user ID
+- *`array`* `$options` Additional options
 
 ## Files
 

@@ -1,9 +1,12 @@
+
+Test file with multiple parameters
+
 ## Auto-generated Example
 
 ```php
 add_filter(
-    'multi_param_hook',
-    function (
+   'multi_param_hook',
+    function(
         $param1,
         $param2,
         $extra_data
