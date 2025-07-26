@@ -39,9 +39,13 @@
 
 - [`three_param_hook`](three_param_hook)
 
-## two_params_action.php
+## two_params.php
 
 - [`two_param_hook`](two_param_hook)
+
+## two_params_action.php
+
+- [`two_param_action_hook`](two_param_action_hook) Test file with two parameters using do_action
 
 ## zero_params.php
 
