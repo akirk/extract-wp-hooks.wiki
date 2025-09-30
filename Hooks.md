@@ -19,6 +19,10 @@
 
 - [`user_data_filter`](user_data_filter) Test hook with example code
 
+## dynamic_hook.php
+
+- [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
+
 ## gatherpress.php
 
 - [`gatherpress_pseudopostmetas`](gatherpress_pseudopostmetas) Filters the list of data-names and their respective export- and import-callbacks.
