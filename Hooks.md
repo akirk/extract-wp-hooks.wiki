@@ -27,6 +27,10 @@
 
 - [`multi_param_hook`](multi_param_hook)
 
+## null_param.php
+
+- [`activitypub_pre_get_by_username`](activitypub_pre_get_by_username) Filter the username before we do anything else.
+
 ## one_param_action.php
 
 - [`one_param_hook`](one_param_hook)
@@ -43,7 +47,7 @@
 
 - [`two_param_hook`](two_param_hook)
 
-## two_params_action.php
+## two_params_action_second_file.php
 
 - [`two_param_action_hook`](two_param_action_hook) Test file with two parameters using do_action
 
