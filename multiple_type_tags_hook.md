@@ -21,6 +21,12 @@ add_filter(
 ## Parameters
 
 - *`array`* `$args` {
+  - *`string`* `$name` Term name.
+  - *`string`* `$slug` Term slug.
+  - *`int`* `$parent` Parent term ID.
+  - *`string`* `$taxonomy` Taxonomy name.
+  - *`int`* `$level` Hierarchy level (1-6).
+  - *`array<string, string>`* `$location` Full location data array.
 
 ## Files
 
