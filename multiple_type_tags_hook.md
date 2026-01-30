@@ -15,7 +15,7 @@ add_filter(
 
 ## Parameters
 
-- *`array`* `$args` {
+- *`array`* `$args`
   - *`string`* `$name` Term name.
   - *`string`* `$slug` Term slug.
   - *`int`* `$parent` Parent term ID.
@@ -36,7 +36,8 @@ apply_filters(
 		'taxonomy' => $taxonomy,
 		'level'    => $level,
 		'location' => $location,
-// ...
+	)
+)
 ```
 
 
