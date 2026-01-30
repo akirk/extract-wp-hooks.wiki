@@ -1,11 +1,6 @@
 
 Filter term arguments before creating the term.
 
-
-Term arguments.
-
-}
-
 ## Auto-generated Example
 
 ```php
