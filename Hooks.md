@@ -38,6 +38,14 @@
 
 - [`multi_param_hook`](multi_param_hook)
 
+## multiple_return_tags.php
+
+- [`multiple_return_tags_hook`](multiple_return_tags_hook) Filter with multiple return tags (unusual but should not crash).
+
+## multiple_type_tags.php
+
+- [`multiple_type_tags_hook`](multiple_type_tags_hook) Filter term arguments before creating the term.
+
 ## null_param.php
 
 - [`activitypub_pre_get_by_username`](activitypub_pre_get_by_username) Filter the username before we do anything else.
