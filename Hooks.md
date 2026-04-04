@@ -30,6 +30,10 @@
 
 - [`activitypub_inbox_{$type}`](activitypub_inbox_{$type}) ActivityPub inbox action for specific activity types.
 
+## empty_string_param.php
+
+- [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions)
+
 ## gatherpress.php
 
 - [`gatherpress_pseudopostmetas`](gatherpress_pseudopostmetas) Filters the list of data-names and their respective export- and import-callbacks.
