@@ -54,6 +54,10 @@
 
 - [`gatherpress_pseudopostmetas`](gatherpress_pseudopostmetas) Filters the list of data-names and their respective export- and import-callbacks.
 
+## generic_type_with_space.php
+
+- [`generic_type_with_space_hook`](generic_type_with_space_hook) Filters the AT Tags emitted in the page head.
+
 ## malformed_example_hook.php
 
 - [`malformed_example_hook`](malformed_example_hook) A hook with a malformed example.
