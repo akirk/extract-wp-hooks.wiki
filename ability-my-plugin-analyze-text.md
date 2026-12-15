@@ -1,3 +1,5 @@
+# my-plugin/analyze-text
+
 
 Analyzes text and returns a sentiment result.
 
@@ -14,19 +16,52 @@ Analyzes text and returns a sentiment result.
 ## Input Schema
 
 ```php
-array('type'=>'string','description'=>__('The text to analyze.','my-plugin'),'minLength'=>10,)
+array(
+    'type' => 'string',
+    'description' => __('The text to analyze.','my-plugin'),
+    'minLength' => 10,
+)
 ```
 
 ## Output Schema
 
 ```php
-array('type'=>'string','enum'=>array('positive','negative','neutral'),)
+array(
+    'type' => 'string',
+    'enum' => array(
+        'positive',
+        'negative',
+        'neutral',
+    ),
+)
 ```
 
 ## Metadata
 
 ```php
-array('show_in_rest'=>true,'annotations'=>array('readonly'=>true,),)
+array(
+    'show_in_rest' => true,
+    'annotations' => array(
+        'readonly' => true,
+    ),
+)
+```
+
+## Auto-generated Example
+
+```php
+$ability = wp_get_ability( 'my-plugin/analyze-text' );
+
+if ( $ability ) {
+    $input = 'ExampleExample';
+    $result = $ability->execute( $input );
+
+    if ( is_wp_error( $result ) ) {
+        // Handle the error.
+    } else {
+        // Use the result.
+    }
+}
 ```
 
 ## Files

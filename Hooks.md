@@ -1,4 +1,8 @@
 
+## Abilities: my-apps
+
+- [`my-apps/add-app`](ability-my-apps-add-app)
+
 ## Abilities: my-plugin
 
 - [`my-plugin/analyze-text`](ability-my-plugin-analyze-text) Analyzes text and returns a sentiment result.

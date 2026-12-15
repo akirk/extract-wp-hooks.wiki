@@ -1,3 +1,5 @@
+# analyze-text
+
 
 Analyzes text.
 
@@ -8,6 +10,22 @@ Analyzes text.
 - Category: `text-processing`
 - Execute callback: `my_plugin_analyze_text`
 - Permission callback: `__return_true`
+
+## Auto-generated Example
+
+```php
+$ability = wp_get_ability( 'analyze-text' );
+
+if ( $ability ) {
+    $result = $ability->execute();
+
+    if ( is_wp_error( $result ) ) {
+        // Handle the error.
+    } else {
+        // Use the result.
+    }
+}
+```
 
 ## Files
 
