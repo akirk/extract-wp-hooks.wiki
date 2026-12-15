@@ -1,4 +1,8 @@
 
+## Abilities: my-plugin
+
+- [`my-plugin/analyze-text`](ability-my-plugin-analyze-text) Analyzes text and returns a sentiment result.
+
 ## action_hook.php
 
 - [`test_action`](test_action)
@@ -109,6 +113,10 @@
 ## two_params_action_second_file.php
 
 - [`two_param_action_hook`](two_param_action_hook) Test file with two parameters using do_action
+
+## wp_ability_without_namespace.php
+
+- [`analyze-text`](ability-analyze-text) Analyzes text.
 
 ## zero_params.php
 
