@@ -15,6 +15,15 @@ Analyzes text and returns a sentiment result.
 
 ## Input Schema
 
+**Type:** string
+
+The text to analyze.
+
+Minimum length: 10
+
+<details>
+<summary>Schema definition</summary>
+
 ```php
 array(
     'type' => 'string',
@@ -23,7 +32,16 @@ array(
 )
 ```
 
+</details>
+
 ## Output Schema
+
+**Type:** string
+
+Allowed values: ["positive","negative","neutral"]
+
+<details>
+<summary>Schema definition</summary>
 
 ```php
 array(
@@ -36,7 +54,16 @@ array(
 )
 ```
 
+</details>
+
 ## Metadata
+
+**REST API availability:** Yes
+
+**Read-only:** Yes
+
+<details>
+<summary>Metadata definition</summary>
 
 ```php
 array(
@@ -46,6 +73,8 @@ array(
     ),
 )
 ```
+
+</details>
 
 ## Auto-generated Example
 
